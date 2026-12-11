@@ -1,0 +1,50 @@
+{
+  "type": "cmds",
+  "vnumber": 100,
+  "ctx": {
+    "name": "Motor example",
+    "is_group": true,
+    "down": true,
+    "subCmds": [
+      {
+        "name": "Stop",
+        "intro": "Example stop command. Match the firmware protocol.",
+        "intro_on": false,
+        "hex_on": false,
+        "loop_on": false,
+        "loop_count": 1,
+        "loop_ms": 200,
+        "cmd_hex": "6D 3D 30 21",
+        "is_group": false,
+        "down": false,
+        "subCmds": []
+      },
+      {
+        "name": "Set speed",
+        "intro": "Replace the parameter with the target speed accepted by the firmware.",
+        "intro_on": false,
+        "hex_on": false,
+        "loop_on": false,
+        "loop_count": 1,
+        "loop_ms": 200,
+        "cmd_hex": "73 3D 25 66 21",
+        "is_group": false,
+        "down": false,
+        "subCmds": []
+      },
+      {
+        "name": "Enable display filter",
+        "intro": "Example display-filter command.",
+        "intro_on": false,
+        "hex_on": false,
+        "loop_on": false,
+        "loop_count": 1,
+        "loop_ms": 200,
+        "cmd_hex": "66 69 6C 74 65 72 3D 31 21",
+        "is_group": false,
+        "down": false,
+        "subCmds": []
+      }
+    ]
+  }
+}
